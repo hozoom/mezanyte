@@ -1,0 +1,19 @@
+{
+  "name": "ميزانيتي - إدارة الميزانية والالتزامات الشهرية",
+  "short_name": "ميزانيتي",
+  "description": "تطبيق شخصي لإدارة الدخل والمصروفات والالتزامات الشهرية الثابتة بالريال السعودي",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F7F6",
+  "theme_color": "#0F766E",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
